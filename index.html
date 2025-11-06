@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="en" itemscope itemtype="https://schema.org/MedicalClinic">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Expert cardiology care in Houston by Dr. Ali, MD, FACC. Board-certified heart specialist offering preventative care, advanced diagnostics & treatment.">
+    <meta name="keywords" content="cardiologist Houston, heart doctor, cardiac care, hypertension treatment, heart specialist, Houston cardiology, heart clinic Houston">
+    <meta name="author" content="Unity Heart Institute">
+    
+    <!-- Schema.org markup for Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Unity Heart Institute",
+      "description": "Expert cardiology care in Houston by Dr. Ali, MD, FACC. Board-certified heart specialist.",
+      "url": "https://unityheartinstitute.com",
+      "telephone": "+1-555-227-3422",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Heart Institute Blvd, Suite 205",
+        "addressLocality": "Houston",
+        "addressRegion": "TX",
+        "postalCode": "77054",
+        "addressCountry": "US"
+      },
+      "medicalSpecialty": "Cardiology",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Cardiology Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Preventative Heart Health"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Advanced Cardiac Diagnostics"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cardiac Conditions Treatment"
+            }
+          }
+        ]
+      },
+      "areaServed": "Houston, TX",
+      "sameAs": []
+    }
+    </script>
+    
+    <title>Unity Heart Institute | Cardiologist in Houston | Dr. Ali, MD, FACC</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16,28 C16,28 8,22 8,14 C8,10 11,7 15,7 C17,7 19,8 20,9 C21,8 23,7 25,7 C29,7 32,10 32,14 C32,22 24,28 24,28 C24,28 20,32 16,32 C12,32 8,28 8,28 Z' fill='%239e2a2b'/><path d='M20,14 L18,16 L16,14 L14,16 L12,14' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' fill='none'/></svg>">
+    
+    <!-- Font Awesome for Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #1a365d;
+            --accent-burgundy: #9e2a2b;
+            --light-blue: #2d3748;
+            --white: #ffffff;
+            --light-gray: #f7fafc;
+            --medium-gray: #e2e8f0;
+            --text-dark: #2d3748;
+            --text-light: #718096;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --form-bg: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            background: var(--white);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            flex-shrink: 0;
+        }
+
+        .logo-text h1 {
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            margin: 0;
+            font-weight: 700;
+        }
+
+        .logo-text p {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        .nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav a:hover {
+            color: var(--accent-burgundy);
+        }
+
+        .nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-burgundy);
+            transition: width 0.3s;
+        }
+
+        .nav a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            flex-direction: column;
+            background: none;
+            border: none;
+            cursor: pointer;
+            gap: 4px;
+        }
+
+        .mobile-menu-btn span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary-blue);
+            transition: 0.3s;
+        }
+
+        /* CTA Button Styles */
+        .cta-button {
+            background: var(--accent-burgundy);
+            color: var(--white);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 0.95rem;
+        }
+
+        .cta-button:hover {
+            background: #7a1c1d;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .cta-button.primary {
+            background: var(--accent-burgundy);
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            border: 2px solid var(--accent-burgundy);
+            color: var(--accent-burgundy);
+        }
+
+        .cta-button.secondary:hover {
+            background: var(--accent-burgundy);
+            color: var(--white);
+        }
+
+        .cta-button.full-width {
+            width: 100%;
+            padding: 15px;
+            font-size: 1.1rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--light-blue) 100%);
+            color: var(--white);
+            padding: 160px 0 80px;
+            margin-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .sub-header {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            font-weight: 700;
+        }
+
+        .highlight {
+            color: #feb2b2;
+            background: linear-gradient(45deg, #feb2b2, #fed7d7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-description {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .hero-features {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .feature-icon {
+            font-size: 1.1rem;
+        }
+
+        /* Hero Form */
+        .hero-form-container {
+            background: var(--form-bg);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-form-container h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-size: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--medium-gray);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-burgundy);
+        }
+
+        .form-note {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 0;
+            background: var(--light-gray);
+        }
+
+        .services h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-blue);
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 2.5rem 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-burgundy);
+        }
+
+        .service-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .service-features {
+            list-style: none;
+            text-align: left;
+        }
+
+        .service-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid var(--medium-gray);
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .service-features li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-burgundy);
+            font-weight: bold;
+        }
+
+        .service-features li:last-child {
+            border-bottom: none;
+        }
+
+        /* Doctor Profile */
+        .doctor-profile {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .doctor-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .doctor-image .image-placeholder {
+            background: var(--light-gray);
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            text-align: center;
+            border: 2px dashed var(--medium-gray);
+            min-height: 400px;
+        }
+
+        .doctor-image svg {
+            margin-bottom: 1rem;
+        }
+
+        .doctor-image p {
+            color: var(--text-light);
+            font-style: italic;
+        }
+
+        .doctor-info h2 {
+            color: var(--primary-blue);
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .doctor-info blockquote {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--accent-burgundy);
+            border-left: 4px solid var(--accent-burgundy);
+            padding-left: 1.5rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .biography {
+            margin-bottom: 2rem;
+        }
+
+        .biography p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .credentials h4 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .credentials ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+        }
+
+        .credentials li {
+            padding: 0.5rem 0;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        /* Insurance Section */
+        .insurance {
+            padding: 80px 0;
+            background: var(--light-gray);
+            text-align: center;
+        }
+
+        .insurance h2 {
+            color: var(--primary-blue);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .insurance-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            color: var(--text-light);
+        }
+
+        .insurance-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .insurance-logo {
+            background: var(--white);
+            padding: 2rem 1rem;
+            border-radius: 50%;
+            font-weight: 600;
+            color: var(--primary-blue);
+            box-shadow: var(--shadow);
+            transition: all 0.3s;
+            border: 2px solid transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 180px;
+            aspect-ratio: 1;
+            font-size: 0.9rem;
+        }
+
+        .insurance-logo:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-burgundy);
+        }
+
+        .insurance-note {
+            color: var(--text-light);
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .contact h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--primary-blue);
+            font-weight: 700;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            background: var(--light-gray);
+            padding: 1rem;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-item h4 {
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-item p {
+            color: var(--text-dark);
+            line-height: 1.5;
+        }
+
+        .contact-item em {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .map-placeholder .map {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .map h4 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .map-image {
+            margin-bottom: 1rem;
+        }
+
+        .map p {
+            color: var(--text-light);
+            font-style: italic;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary-blue);
+            color: var(--white);
+            padding: 60px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: #feb2b2;
+            font-size: 1.2rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #feb2b2;
+            text-decoration: underline;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--accent-burgundy);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--light-blue);
+            padding-top: 2rem;
+            text-align: center;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom a {
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        .footer-bottom a:hover {
+            text-decoration: underline;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .modal-content {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 500px;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .close-button {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            color: var(--text-light);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: background 0.3s;
+        }
+
+        .close-button:hover {
+            background: var(--light-gray);
+        }
+
+        .modal h3 {
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        .modal-subtitle {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero .container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .hero-form-container {
+                max-width: 500px;
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header .container {
+                flex-direction: column;
+                gap: 1rem;
+                padding: 1rem;
+            }
+            
+            .nav {
+                width: 100%;
+            }
+            
+            .nav ul {
+                flex-direction: column;
+                gap: 1rem;
+                width: 100%;
+                display: none;
+            }
+            
+            .nav ul.active {
+                display: flex;
+            }
+            
+            .mobile-menu-btn {
+                display: flex;
+                position: absolute;
+                top: 1rem;
+                right: 1rem;
+            }
+            
+            .hero {
+                padding: 140px 0 60px;
+                text-align: center;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-buttons {
+                justify-content: center;
+            }
+            
+            .hero-features {
+                justify-content: center;
+            }
+            
+            .doctor-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 2rem;
+            }
+            
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .credentials ul {
+                grid-template-columns: 1fr;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .insurance-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+            }
+            
+            .insurance-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .modal-content {
+                padding: 1.5rem;
+            }
+            
+            .hero-form-container {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" class="logo-icon">
+                    <defs>
+                        <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#1a365d"/>
+                            <stop offset="100%" stop-color="#2d3748"/>
+                        </linearGradient>
+                    </defs>
+                    <!-- Heart Icon -->
+                    <path d="M25,35 C25,25 35,20 40,25 C45,20 55,25 55,35 C55,45 40,50 40,50 C40,50 25,45 25,35 Z" 
+                          transform="translate(-15,-15) scale(0.8)" fill="url(#heartGradient)"/>
+                    <!-- Pulse Line -->
+                    <path d="M15,25 L20,22 L23,25 L28,20 L30,25 L35,22 L38,25" 
+                          stroke="#9e2a2b" stroke-width="3" stroke-linecap="round" fill="none"/>
+                    <!-- Medical Cross -->
+                    <rect x="32" y="18" width="4" height="14" fill="#9e2a2b"/>
+                    <rect x="26" y="24" width="14" height="4" fill="#9e2a2b"/>
+                </svg>
+                <div class="logo-text">
+                    <h1>Unity Heart Institute</h1>
+                    <p>Dr. Ali, M.D., FACC | Board Certified Cardiologist</p>
+                </div>
+            </div>
+            <nav class="nav" role="navigation" aria-label="Main navigation">
+                <ul id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#doctor">Meet Dr. Ali</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><button class="cta-button" onclick="openBookingModal()" aria-label="Schedule a consultation">Schedule Consultation</button></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Toggle mobile menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" role="main">
+        <div class="container">
+            <div class="hero-content">
+                <p class="sub-header">Trusted Cardiology Care in Houston</p>
+                <h1>Expert Heart Care, <span class="highlight">Driven by Compassion.</span></h1>
+                <p class="hero-description">Dr. Ali provides comprehensive, patient-focused cardiology services in Houston. From preventative health to advanced diagnostics and treatment, your heart health is our highest priority.</p>
+                <div class="hero-buttons">
+                    <button class="cta-button primary" onclick="scrollToSection('services')">Learn More About Services</button>
+                </div>
+                <div class="hero-features">
+                    <div class="feature">
+                        <span class="feature-icon">✅</span>
+                        <span>Board Certified Cardiologist</span>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">✅</span>
+                        <span>Accepting New Patients</span>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">✅</span>
+                        <span>Most Insurance Accepted</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-form-container">
+                <h3>Schedule Your Consultation</h3>
+                <form id="heroAppointmentForm">
+                    <div class="form-group">
+                        <label for="heroFullName">Full Name *</label>
+                        <input type="text" id="heroFullName" name="heroFullName" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="heroEmail">Email Address *</label>
+                        <input type="email" id="heroEmail" name="heroEmail" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="heroPhone">Phone Number *</label>
+                        <input type="tel" id="heroPhone" name="heroPhone" required placeholder="(555) 123-4567">
+                    </div>
+                    <div class="form-group">
+                        <label for="heroPreferredDate">Preferred Date *</label>
+                        <input type="date" id="heroPreferredDate" name="heroPreferredDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="heroReason">Reason for Visit *</label>
+                        <select id="heroReason" name="heroReason" required>
+                            <option value="">Select Reason for Visit</option>
+                            <option value="New Patient Consultation">New Patient Consultation</option>
+                            <option value="Chest Pain Evaluation">Chest Pain Evaluation</option>
+                            <option value="Hypertension Follow-up">Hypertension Follow-up</option>
+                            <option value="High Cholesterol Management">High Cholesterol Management</option>
+                            <option value="Arrhythmia / Palpitations">Arrhythmia / Palpitations</option>
+                            <option value="Heart Health Risk Assessment">Heart Health Risk Assessment</option>
+                            <option value="Routine Cardiac Testing">Routine Cardiac Testing</option>
+                            <option value="Other">Other (please specify in notes)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="heroNotes">Additional Notes</label>
+                        <textarea id="heroNotes" name="heroNotes" rows="3" placeholder="Any specific concerns or questions..."></textarea>
+                    </div>
+                    <button type="submit" class="cta-button primary full-width">Submit Appointment Request</button>
+                    <p class="form-note">Our team will contact you within 24 hours to confirm your appointment.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services" role="region" aria-labelledby="services-heading">
+        <div class="container">
+            <h2 id="services-heading">Comprehensive Cardiology Services</h2>
+            <p class="section-subtitle">Complete cardiac care for all your heart health needs</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Preventative Heart Health</h3>
+                    <p>Risk assessments, cholesterol management, and personalized lifestyle counseling to prevent cardiovascular disease and promote long-term wellness.</p>
+                    <ul class="service-features">
+                        <li>Cardiac Risk Assessment</li>
+                        <li>Cholesterol Management</li>
+                        <li>Hypertension Screening</li>
+                        <li>Lifestyle Counseling</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>Advanced Diagnostics</h3>
+                    <p>Utilizing state-of-the-art diagnostic tools including EKG, Echocardiograms, Stress Testing, and Holter Monitoring for accurate diagnosis.</p>
+                    <ul class="service-features">
+                        <li>EKG/ECG Testing</li>
+                        <li>Echocardiograms</li>
+                        <li>Stress Testing</li>
+                        <li>Holter Monitoring</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💊</div>
+                    <h3>Cardiac Conditions Treatment</h3>
+                    <p>Comprehensive management of hypertension, arrhythmia, heart failure, and coronary artery disease with personalized treatment plans.</p>
+                    <ul class="service-features">
+                        <li>Hypertension Management</li>
+                        <li>Arrhythmia Treatment</li>
+                        <li>Heart Failure Care</li>
+                        <li>Coronary Artery Disease</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">❤️</div>
+                    <h3>Heart Disease Prevention</h3>
+                    <p>Personalized prevention strategies including nutrition planning, exercise recommendations, and medication management to reduce heart disease risk.</p>
+                    <ul class="service-features">
+                        <li>Nutritional Counseling</li>
+                        <li>Exercise Prescription</li>
+                        <li>Medication Management</li>
+                        <li>Risk Factor Modification</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctor Profile Section -->
+    <section id="doctor" class="doctor-profile" role="region" aria-labelledby="doctor-heading">
+        <div class="container">
+            <div class="doctor-content">
+                <div class="doctor-image">
+                    <div class="image-placeholder">
+                        <svg width="200" height="200" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="90" fill="#e2e8f0"/>
+                            <path d="M100,70 A30,30 0 1,1 100,130 A30,30 0 1,1 100,70 Z" fill="#9e2a2b"/>
+                            <circle cx="80" cy="85" r="10" fill="white"/>
+                            <circle cx="120" cy="85" r="10" fill="white"/>
+                            <path d="M80,120 Q100,140 120,120" stroke="white" stroke-width="8" fill="none"/>
+                        </svg>
+                        <p>Dr. Ali Photo</p>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h2 id="doctor-heading">Dr. Ali, M.D., FACC</h2>
+                    <blockquote>
+                        "The health of your heart is my singular focus. I utilize the latest research and technology to deliver world-class cardiac care with compassion and understanding."
+                    </blockquote>
+                    <div class="biography">
+                        <p>Dr. Ali is a board-certified Cardiologist and a Fellow of the American College of Cardiology (FACC). He completed his fellowship at the Cleveland Clinic and has over 12 years of experience managing complex heart conditions.</p>
+                        <p>He is dedicated to empowering patients through education and personalized treatment plans, ensuring you are an active participant in your heart health journey.</p>
+                    </div>
+                    <div class="credentials">
+                        <h4>Key Credentials & Expertise:</h4>
+                        <ul>
+                            <li>✓ Board Certified in Cardiovascular Disease</li>
+                            <li>✓ Fellow, American College of Cardiology (FACC)</li>
+                            <li>✓ Cleveland Clinic Fellowship Trained</li>
+                            <li>✓ 12+ Years of Experience</li>
+                            <li>✓ Specializes in Preventative Cardiology</li>
+                            <li>✓ Expert in Complex Arrhythmia & Heart Failure</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insurance Section -->
+    <section class="insurance" role="region" aria-labelledby="insurance-heading">
+        <div class="container">
+            <h2 id="insurance-heading">Accepted Insurance Plans</h2>
+            <p class="insurance-subtitle">We work with most major Houston insurance providers</p>
+            <div class="insurance-grid">
+                <div class="insurance-logo">Blue Cross Blue Shield of Texas</div>
+                <div class="insurance-logo">Aetna</div>
+                <div class="insurance-logo">Medicare</div>
+                <div class="insurance-logo">Cigna</div>
+                <div class="insurance-logo">UnitedHealthcare</div>
+                <div class="insurance-logo">Humana</div>
+            </div>
+            <p class="insurance-note">Don't see your insurance? Call us at <strong>(555) CARDIAC</strong> to verify your coverage.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" role="region" aria-labelledby="contact-heading">
+        <div class="container">
+            <h2 id="contact-heading">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Heart Institute Blvd, Suite 205<br>Houston, TX 77054</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>(555) CARDIAC<br><em>For urgent matters, call our main line</em></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <h4>Office Hours</h4>
+                            <p>Monday - Friday: 8:30 AM – 4:30 PM<br><em>For emergencies, dial 911</em></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>appointments@unityheart.com<br><em>General inquiries only</em></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-placeholder">
+                    <div class="map">
+                        <h4>Our Location in Houston</h4>
+                        <div class="map-image">
+                            <svg width="100%" height="200" viewBox="0 0 300 200">
+                                <rect width="300" height="200" fill="#e2e8f0"/>
+                                <path d="M150,100 L150,80 L170,70 L190,90 L180,110 L160,120 Z" fill="#9e2a2b"/>
+                                <circle cx="150" cy="100" r="5" fill="#1a365d"/>
+                                <text x="150" y="130" text-anchor="middle" font-family="Arial" font-size="12" fill="#2d3748">Heart Institute Location</text>
+                            </svg>
+                        </div>
+                        <p>Conveniently located in the Houston Medical Center area</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <svg width="30" height="30" viewBox="0 0 30 30" class="logo-icon">
+                            <path d="M15,22 C15,17 20,15 22,17 C24,15 29,17 29,22 C29,27 22,29 22,29 C22,29 15,27 15,22 Z" 
+                                  transform="translate(-12,-12) scale(0.6)" fill="#feb2b2"/>
+                        </svg>
+                        <div class="logo-text">
+                            <h3>Unity Heart Institute</h3>
+                            <p>Expert Heart Care, Driven by Compassion.</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#doctor">About Dr. Ali</a></li>
+                        <li><a href="#contact">Contact & Location</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>123 Heart Institute Blvd<br>Suite 205<br>Houston, TX 77054</p>
+                    <p>Phone: (555) CARDIAC</p>
+                    <p>Email: appointments@unityheart.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Accepted Insurance</h4>
+                    <ul>
+                        <li>Blue Cross Blue Shield</li>
+                        <li>Aetna</li>
+                        <li>Medicare</li>
+                        <li>Cigna</li>
+                        <li>UnitedHealthcare</li>
+                        <li>+ Many More</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Unity Heart Institute. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="close-button" onclick="closeBookingModal()" aria-label="Close modal">×</button>
+            <h3 id="modal-title">Schedule Your Cardiology Appointment</h3>
+            <p class="modal-subtitle">This request will be sent directly to Dr. Ali's team for confirmation.</p>
+            
+            <form id="appointmentForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567">
+                </div>
+                <div class="form-group">
+                    <label for="preferredDate">Preferred Date *</label>
+                    <input type="date" id="preferredDate" name="preferredDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="reason">Reason for Visit *</label>
+                    <select id="reason" name="reason" required>
+                        <option value="">Select Reason for Visit</option>
+                        <option value="New Patient Consultation">New Patient Consultation</option>
+                        <option value="Chest Pain Evaluation">Chest Pain Evaluation</option>
+                        <option value="Hypertension Follow-up">Hypertension Follow-up</option>
+                        <option value="High Cholesterol Management">High Cholesterol Management</option>
+                        <option value="Arrhythmia / Palpitations">Arrhythmia / Palpitations</option>
+                        <option value="Heart Health Risk Assessment">Heart Health Risk Assessment</option>
+                        <option value="Routine Cardiac Testing">Routine Cardiac Testing</option>
+                        <option value="Other">Other (please specify in notes)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea id="notes" name="notes" rows="3" placeholder="Any specific concerns or questions..."></textarea>
+                </div>
+                <button type="submit" class="cta-button primary full-width">Submit Appointment Request</button>
+                <p class="form-note">Our team will contact you within 24 hours to confirm your appointment.</p>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                const headerHeight = document.querySelector('.header').offsetHeight;
+                const elementPosition = element.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerHeight;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        // Mobile menu functionality
+        function toggleMobileMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Modal functionality
+        function openBookingModal() {
+            const modal = document.getElementById('bookingModal');
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeBookingModal() {
+            const modal = document.getElementById('bookingModal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('bookingModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeBookingModal();
+            }
+        });
+
+        // Form submission handler for hero form
+        document.getElementById('heroAppointmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                fullName: document.getElementById('heroFullName').value,
+                email: document.getElementById('heroEmail').value,
+                phone: document.getElementById('heroPhone').value,
+                preferredDate: document.getElementById('heroPreferredDate').value,
+                reason: document.getElementById('heroReason').value,
+                notes: document.getElementById('heroNotes').value
+            };
+            
+            // Send email notification (this would connect to your backend)
+            sendEmailNotification(formData);
+            
+            // Show success message
+            alert('Thank you! Your appointment request has been submitted. We will contact you shortly to confirm.');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Form submission handler for modal form
+        document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                fullName: document.getElementById('fullName').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                preferredDate: document.getElementById('preferredDate').value,
+                reason: document.getElementById('reason').value,
+                notes: document.getElementById('notes').value
+            };
+            
+            // Send email notification (this would connect to your backend)
+            sendEmailNotification(formData);
+            
+            // Show success message
+            alert('Thank you! Your appointment request has been submitted. We will contact you shortly to confirm.');
+            closeBookingModal();
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Email notification function (placeholder for backend integration)
+        function sendEmailNotification(formData) {
+            // This would be replaced with actual email sending code
+            console.log('Sending email notification:', formData);
+            
+            // Example using mailto (fallback)
+            const subject = `New Appointment Request from ${formData.fullName}`;
+            const body = `New appointment request details:
+Name: ${formData.fullName}
+Email: ${formData.email}
+Phone: ${formData.phone}
+Preferred Date: ${formData.preferredDate}
+Reason: ${formData.reason}
+Notes: ${formData.notes}`;
+            
+            // This is a fallback - in production, you'd use a server-side solution
+            // window.location.href = `mailto:alimah19@googlemail.com,akmalshafi@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        }
+
+        // Set minimum date for appointment to today
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('heroPreferredDate').min = today;
+        document.getElementById('preferredDate').min = today;
+
+        // Add smooth scrolling to all navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                scrollToSection(targetId);
+                
+                // Close mobile menu if open
+                const navMenu = document.getElementById('navMenu');
+                if (navMenu.classList.contains('active')) {
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
+
+        // Add intersection observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const animateElements = document.querySelectorAll('.service-card, .doctor-content, .contact-content, .insurance-logo');
+            animateElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
